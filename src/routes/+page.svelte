@@ -410,7 +410,7 @@
 				{
 					type: 9,
 					components: [
-						{ type: 10, content: `## [Unisend](${site})\nA Matrix client for Android and the Linux desktop.\n-# version 0.1.2` }
+						{ type: 10, content: `## [Unisend](${site})\nA Matrix client for Android and the Linux desktop.\n-# version 0.1.3` }
 					],
 					accessory: { type: 11, media: { url: `${site}apple-touch-icon.png` }, description: 'The Unisend icon' }
 				},
@@ -477,7 +477,7 @@
 	<a class="skip" href="#main">Skip to content</a>
 	<header class="nav wrap">
 		<a class="brand" href="#top" aria-label="Unisend, back to top"><img src="/icon.svg" alt="" width="28" height="28" />Unisend</a>
-		<div class="nav-end"><a href="/docs/">Docs</a><span class="ver">version 0.1.2</span></div>
+		<div class="nav-end"><a href="/docs/">Docs</a><span class="ver">version 0.1.3</span></div>
 	</header>
 
 	<main id="main">
@@ -672,7 +672,7 @@
 					<div><dt>Type</dt><dd>Inter, the face the app draws with, and JetBrains Mono for what is quoted from the code. Both under the SIL Open Font License.</dd></div>
 					<div><dt>Icons</dt><dd>Lucide, under the <a href="/LICENSE-LUCIDE.txt">ISC licence</a>, the set the app uses.</dd></div>
 					<div><dt>Pictures</dt><dd>Screenshots of the app with made-up chats. Nobody real is in them.</dd></div>
-					<div><dt>The app</dt><dd>Version 0.1.2. Rust, GPUI for what you see, matrix-sdk for Matrix. Keep your account, choose your client.</dd></div>
+					<div><dt>The app</dt><dd>Version 0.1.3. Rust, GPUI for what you see, matrix-sdk for Matrix. Keep your account, choose your client.</dd></div>
 				</dl>
 			</section>
 		</div>

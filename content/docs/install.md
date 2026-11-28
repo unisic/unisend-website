@@ -7,14 +7,14 @@ group: "Getting started"
 
 ## Downloads
 
-Every release is on [GitHub](https://github.com/unisic/unisend/releases/latest). For 0.1.2:
+Every release is on [GitHub](https://github.com/unisic/unisend/releases/latest). For 0.1.3:
 
 | Platform | File |
 |---|---|
-| Android 8.0 or newer (arm64) | `Unisend-0.1.2.apk` |
-| Linux x86_64 | `Unisend-0.1.2-x86_64.AppImage` |
-| macOS 11 or newer (Apple silicon and Intel) | `Unisend-0.1.2-macos-universal.zip` |
-| Windows x64 | `Unisend-0.1.2-windows-x64.zip` |
+| Android 8.0 or newer (arm64) | `Unisend-0.1.3.apk` |
+| Linux x86_64 | `Unisend-0.1.3-x86_64.AppImage` |
+| macOS 11 or newer (Apple silicon and Intel) | `Unisend-0.1.3-macos-universal.zip` |
+| Windows x64 | `Unisend-0.1.3-windows-x64.zip` |
 
 ## Android
 
@@ -22,22 +22,22 @@ Every release is on [GitHub](https://github.com/unisic/unisend/releases/latest).
 2. Android asks whether the browser or file manager you opened it from may install apps. Allow it for that app.
 3. Install, then open Unisend.
 
-The APK is signed with the same release key as 0.1.0 and 0.1.1, so it installs over them and keeps your data. The key's certificate SHA-256 is:
+The APK is signed with the same release key as every release since 0.1.0, so it installs over them and keeps your data. The key's certificate SHA-256 is:
 
 ```
 c0:fc:54:dc:20:8d:d1:ee:cd:3d:c9:66:47:ae:f2:d2:99:23:26:d0:8e:35:1f:d0:a9:dd:a8:2f:19:29:a8:1b
 ```
 
 > [!NOTE]
-> The release APK has no update checks and no GIF picker. Both exist only in builds made with their own keys: see [Build from source](/docs/build).
+> From 0.1.3, the release APK checks GitHub for a newer version when you tap **Check now** in Settings, Updates (or once a day, if you turn that on), and installs it from there. 0.1.2 and older have no update checks: install 0.1.3 by hand once. The release APK has no GIF picker; that needs a build with its own key, see [Build from source](/docs/build).
 
 ## Linux
 
 The AppImage needs glibc 2.39 or newer. It uses the system's GTK 3, WebKitGTK 4.1 and GStreamer, so those come from your distribution.
 
 ```sh
-chmod +x Unisend-0.1.2-x86_64.AppImage
-./Unisend-0.1.2-x86_64.AppImage
+chmod +x Unisend-0.1.3-x86_64.AppImage
+./Unisend-0.1.3-x86_64.AppImage
 ```
 
 What each library is for:

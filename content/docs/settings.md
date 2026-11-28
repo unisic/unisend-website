@@ -16,6 +16,7 @@ group: "Using Unisend"
 | Data and storage | Storage used, clearing the media cache, how long messages stay in search, media auto-download, the settings file, syncing with another device |
 | Privacy and security | Reading and typing, link previews, blocked people, app lock, screen security and the incognito keyboard (Android) |
 | Devices | Your signed-in devices, verification, the recovery code |
+| Updates (Android) | Check now, checking once a day, installing a newer version from GitHub |
 | Account | Signing out |
 
 ## Moving settings to another device
