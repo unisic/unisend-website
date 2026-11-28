@@ -416,10 +416,6 @@
 				},
 				{ type: 10, content: 'Any homeserver works. A Beeper account adds its bridges, so WhatsApp, Signal, Messenger, Instagram and Telegram land in the same list.' },
 				{ type: 12, items: [{ media: { url: `${site}shots/desktop.png` }, description: 'Unisend on desktop: the chat list beside a group chat' }] },
-				{
-					type: 12,
-					items: ['chat-list', 'chat', 'settings'].map((s) => ({ media: { url: `${site}shots/${s}.png` } }))
-				},
 				{ type: 10, content: '-# No telemetry, no crash reports, no Google services. Screenshots with made-up chats.' },
 				{ type: 14, divider: true, spacing: 1 },
 				{
