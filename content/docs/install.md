@@ -16,12 +16,6 @@ Every release is on [GitHub](https://github.com/unisic/unisend/releases/latest).
 | macOS 11 or newer (Apple silicon and Intel) | `Unisend-0.1.2-macos-universal.zip` |
 | Windows x64 | `Unisend-0.1.2-windows-x64.zip` |
 
-`SHA256SUMS` on the same page lists the checksum of each file. To check a download, run this in the folder that holds both:
-
-```sh
-sha256sum --ignore-missing -c SHA256SUMS
-```
-
 ## Android
 
 1. Download the APK on the phone and open it.
