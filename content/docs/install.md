@@ -7,14 +7,14 @@ group: "Getting started"
 
 ## Downloads
 
-Every release is on [GitHub](https://github.com/unisic/unisend/releases/latest). For 0.1.4:
+Every release is on [GitHub](https://github.com/unisic/unisend/releases/latest). For 0.1.5:
 
 | Platform | File |
 |---|---|
-| Android 8.0 or newer (arm64) | `Unisend-0.1.4.apk` |
-| Linux x86_64 | `Unisend-0.1.4-x86_64.AppImage` |
-| macOS 11 or newer (Apple silicon and Intel) | `Unisend-0.1.4-macos-universal.zip` |
-| Windows x64 | `Unisend-0.1.4-windows-x64.zip` |
+| Android 8.0 or newer (arm64) | `Unisend-0.1.5.apk` |
+| Linux x86_64 | `Unisend-0.1.5-x86_64.AppImage` |
+| macOS 11 or newer (Apple silicon and Intel) | `Unisend-0.1.5-macos-universal.zip` |
+| Windows x64 | `Unisend-0.1.5-windows-x64.zip` |
 
 ## Android
 
@@ -36,9 +36,11 @@ c0:fc:54:dc:20:8d:d1:ee:cd:3d:c9:66:47:ae:f2:d2:99:23:26:d0:8e:35:1f:d0:a9:dd:a8
 The AppImage needs glibc 2.39 or newer. It uses the system's GTK 3, WebKitGTK 4.1 and GStreamer, so those come from your distribution.
 
 ```sh
-chmod +x Unisend-0.1.4-x86_64.AppImage
-./Unisend-0.1.4-x86_64.AppImage
+chmod +x Unisend-0.1.5-x86_64.AppImage
+./Unisend-0.1.5-x86_64.AppImage
 ```
+
+From 0.1.5 the AppImage carries update information, so [Gear Lever](https://github.com/mijorus/gearlever) or AppImageUpdate can update it from the newest GitHub release. The app itself does not check for updates on the desktop. 0.1.4 and older have no update information: download 0.1.5 by hand once.
 
 What each library is for:
 

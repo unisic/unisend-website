@@ -31,6 +31,8 @@ On Android each chat gets one notification, with **Reply** and **Mark as read**.
 | macOS | Buttons, but no reply box, picture or sound |
 | Windows | Reply box; its buttons answer only while Unisend runs |
 
+On the desktop a chat's notification shows its newest message. Turn on Settings, Notifications, **Show earlier messages** to see the ones before it too. When many messages come at once, as in a spam wave, at most one notification pops up and sounds every 3 seconds; the rest update it silently.
+
 With the [app lock](/docs/app-lock) on, a desktop notification names only the chat ("New message") and has no buttons until you unlock. On Android, what the lock screen shows is up to Android's own lock-screen notification settings.
 
 ## Sounds
